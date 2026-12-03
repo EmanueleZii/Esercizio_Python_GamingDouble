@@ -24,3 +24,13 @@ for i in range(n):
 print("Account creati e inserimento completato")
 print("Hai inserito tutti questi account: {}".format(len(users)))
 
+eta =[]
+gender = []
+
+for user in users:
+    eta.append(user["eta"])
+    gender.append(user["gender"])
+
+print("l eta media dei account creati e {}".format(sum(eta)/len(users)))
+print("l gender dei account creati e {}".format(gender.count("F")))
+
