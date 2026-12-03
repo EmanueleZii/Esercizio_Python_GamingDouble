@@ -1,14 +1,7 @@
 # Esercizio_Python_GamingDouble
 Esercizio_Python_GamingDouble (piccolo esercizio trovato online è lo svolto)
 
-
-Compito 1
-
-Dichiarare due liste di numeri con cinque elementi ciascuna e creare una lista concatenata che le includa entrambe.
-
-BONUS: prendere gli elementi delle due liste dall'utente chiedendoli uno per uno
-
-Compito 2
+Compito 
 
 Immaginiamo di dover creare un registro di utenti per un Casinò. Creare uno script che chieda da terminale i dati di N utenti (N è una variabile) e salvare ogni utente in un dizionario. I dizionari relativi ad ogni utente devono essere contenuti in una lista. Il programma deve rifiutare una inserzione (e terminare) se il nickname di uno degli utenti è già presente nel sistema. Non terminare il programma usando la funzione exit() ma assicurarsi che sia il flow del programma a gestire questo caso.
 
